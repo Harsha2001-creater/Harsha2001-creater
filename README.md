@@ -1,106 +1,171 @@
-<div style="background-color: #1f1f1f; padding: 20px;">
-<div align="center">
-  <img src="https://github.com/Harsha2001-creater/Harsha2001-creater/blob/main/banner.jpg" alt="Profile Banner" style="width: 100%; height: 350px">
-</div>
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117%2C45:1E1B4B%2C75:7C3AED%2C100:00F5FF&height=260&section=header&text=SRI%20HARSHA%20VARDHAN%20MADHIRI&fontSize=40&fontColor=E6FBFF&fontAlignY=36&desc=AI%20ENGINEER%20%E2%80%A2%20AGENTIC%20SYSTEMS%20%E2%80%A2%20LLMs%20%E2%80%A2%20RAG&descSize=17&descAlignY=56&animation=twinkling">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,55:7C3AED,100:06B6D4&height=260&section=header&text=SRI%20HARSHA%20VARDHAN%20MADHIRI&fontSize=40&fontColor=FFFFFF&fontAlignY=36&desc=AI%20ENGINEER%20%E2%80%A2%20AGENTIC%20SYSTEMS%20%E2%80%A2%20LLMs%20%E2%80%A2%20RAG&descSize=17&descAlignY=56&animation=twinkling" width="100%" alt="Sri Harsha Vardhan Madhiri, AI Engineer: agentic systems, LLMs, RAG">
+  </picture>
+</p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=21&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=780&height=48&lines=Building+production+AI+agents;Multi-agent+systems+%E2%80%A2+MCP+%E2%80%A2+LangGraph;LLM+observability+%2B+evaluation;AI+data+governance+%2B+prompt-injection+defense">
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=21&duration=2800&pause=900&color=7C3AED&center=true&vCenter=true&width=780&height=48&lines=Building+production+AI+agents;Multi-agent+systems+%E2%80%A2+MCP+%E2%80%A2+LangGraph;LLM+observability+%2B+evaluation;AI+data+governance+%2B+prompt-injection+defense" alt="Building production AI agents. Multi-agent systems, MCP, LangGraph. LLM observability and evaluation. AI data governance and prompt-injection defense.">
+  </picture>
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/sriharshavardhanm/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"/></a>
+  <a href="mailto:sriharshavardhanmadhiri@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-20F8FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email"/></a>
+  <a href="https://github.com/Harsha2001-creater/Banking-Agent"><img src="https://img.shields.io/badge/Featured-NexusBank%20AI-9333EA?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Featured project: NexusBank AI"/></a>
+</p>
 
-<h1 align="center"><img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" alt="Wave GIF" width="50" height="50"> Hey there, I'm <span style="color:#ffcc00">Sri Harsha Vardhan M</span></h1>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt=""/>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=F75305&size=28&center=true&vCenter=true&width=700&height=60&lines=Data+Engineer;Azure+%26+Databricks+Specialist;PySpark+%7C+SQL+%7C+Streaming;Lakehouse+Architect" />
-</div>
+<!-- ═══════════════════════════ 01 WHOAMI ═══════════════════════════ -->
+## ◈ 01 · `whoami`
 
+```python
+class AIEngineer:
+    name       = "Sri Harsha Vardhan Madhiri"
+    role       = "AI Engineer"
+    focus      = ["multi-agent systems", "LLM observability", "evaluation", "AI data governance"]
 
-| Data Engineer with 4+ years of experience building scalable batch and streaming data platforms on Azure and AWS. Skilled in PySpark, Databricks, and Delta Lake, with hands-on experience designing medallion architectures for healthcare analytics and AI-driven solutions. | <div align="center"><img src="https://media.giphy.com/media/2IudUHdI075HL02Pkk/giphy.gif?cid=790b7611oogvdkp479t4d6hb10je4x2xxdct3p47lz86t7ar&ep=v1_gifs_search&rid=giphy.gif&ct=g" alt="Data Engineering GIF" width="300" height="200"/></div> |
-| --- | --- |
+    in_prod    = ["production agents for enterprise business teams",
+                  "governance, tracing and evaluation around them"]
+    building   = ["multi-agent systems with per-user access control", "agent & skill registry"]
+    previously = ["multi-agent customer-support chatbot -> production",
+                  "data engineering: Python, SQL, PySpark"]
+    education  = "M.S. Data Science, UMBC"
+```
 
+<!-- ═══════════════════════════ 02 IN PRODUCTION ═══════════════════════════ -->
+## ◈ 02 · What I build
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:161B22,100:1E1B4B&height=300&text=AGENTS&fontSize=120&fontColor=00F5FF&fontAlignY=42&desc=PRODUCTION%20AI%20AGENTS&descSize=30&descAlignY=80&animation=twinkling" width="32%" alt="Agents: production AI agents"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:161B22,100:2E1065&height=300&text=GUARDRAILS&fontSize=104&fontColor=C084FC&fontAlignY=42&desc=PROMPT-INJECTION%20DEFENSE&descSize=30&descAlignY=80&animation=twinkling" width="32%" alt="Guardrails: prompt-injection defense"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:161B22,100:4A044E&height=300&text=EVALS&fontSize=120&fontColor=FF5CE1&fontAlignY=42&desc=TRACING%20%2B%20EVALUATION&descSize=30&descAlignY=80&animation=twinkling" width="32%" alt="Evals: tracing and evaluation"/>
+</p>
 
+I build and run production agents for enterprise business teams, owning each from requirements to deployment, with tool calling and multi-step workflows that connect to enterprise systems such as Jira and ServiceNow.
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/MODULE%2001-GOVERNANCE%20LAYER-20F8FF?style=for-the-badge&labelColor=0D1117" alt="Module 01: governance layer"/><br/>
+      <sub>Built a data governance layer that screens data and prompts, blocking prompt injection and data poisoning.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/MODULE%2002-OBSERVABILITY%20SDK-9333EA?style=for-the-badge&labelColor=0D1117" alt="Module 02: observability SDK"/><br/>
+      <sub>Developing a LangSmith-based SDK that traces every agent run for latency, cost and quality.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/MODULE%2003-EVALUATION%20AGENTS-C026D3?style=for-the-badge&labelColor=0D1117" alt="Module 03: evaluation agents"/><br/>
+      <sub>Built evaluation agents that test other agents' accuracy against their use cases.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/MODULE%2004-MODEL%20PLATFORM-2563EB?style=for-the-badge&labelColor=0D1117" alt="Module 04: model platform"/><br/>
+      <sub>On the platform team behind a governed multi-model platform, including a review pipeline that vets open-source models.</sub>
+    </td>
+  </tr>
+</table>
 
+<p>
+  <img src="https://img.shields.io/badge/NOW%20BUILDING-multi--agent%20systems%20with%20access%20control-20F8FF?style=flat-square&labelColor=0D1117" alt="Now building: multi-agent systems with access control"/>
+  <img src="https://img.shields.io/badge/NOW%20BUILDING-agent%20%26%20skill%20registry-9333EA?style=flat-square&labelColor=0D1117" alt="Now building: agent and skill registry"/>
+</p>
 
+<!-- ═══════════════════════════ 03 PROJECTS ═══════════════════════════ -->
+## ◈ 03 · Featured projects
 
-- 🌱 Learning **Data Science**
-- 💻 Checkout my projects [![Projects](https://img.shields.io/badge/-Projects-181717?style=flat-square&labelColor=000000&logo=GitHub&link=https://github.com/Harsha2001-creater)](https://github.com/Harsha2001-creater)
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>▸ <a href="https://github.com/Harsha2001-creater/Banking-Agent">NexusBank AI</a></h3>
+      <img src="https://img.shields.io/badge/EDUCATIONAL%20PROJECT-FBBF24?style=flat-square" alt="Educational project"/>
+      <p>A stateful banking agent that routes requests to scoped SQL tools over an AWS RDS ledger. It runs Agentic RAG over regulatory PDFs streamed from S3 into pgvector, cites the source document, and requires human-in-the-loop approval before INSERT/UPDATE writes.</p>
+      <img src="https://img.shields.io/badge/LangGraph-1E1B4B?style=flat-square&logo=langgraph&logoColor=00F5FF" alt="LangGraph"/>
+      <img src="https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-1E1B4B?style=flat-square&logo=postgresql&logoColor=00F5FF" alt="PostgreSQL and pgvector"/>
+      <img src="https://img.shields.io/badge/AWS%20RDS%20%2B%20S3-1E1B4B?style=flat-square" alt="AWS RDS and S3"/>
+      <img src="https://img.shields.io/badge/Hugging%20Face%20embeddings-1E1B4B?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face embeddings"/>
+      <img src="https://img.shields.io/badge/OpenRouter-1E1B4B?style=flat-square" alt="OpenRouter"/>
+      <details>
+        <summary><b>View architecture</b></summary>
 
-- 📝 I occasionally pen down thoughts on Medium [![Medium](https://img.shields.io/badge/-@sriharshawrites-03a57a?style=flat-square&labelColor=000000&logo=Medium&link=https://medium.com/@sriharshawrites/)](https://medium.com/@sriharshawrites/)
+```mermaid
+flowchart LR
+    U([User]) --> A[LangGraph ReAct agent<br/>LLM via OpenRouter]
+    A <--> M[(MemorySaver<br/>session memory)]
+    A --> R1[Accounts tool<br/>read]
+    A --> R2[Transactions tool<br/>read]
+    A --> W[Support tool<br/>write]
+    A --> K[Knowledge tool<br/>RAG]
+    W --> H{Human approval}
+    H -- approved --> DB[(AWS RDS PostgreSQL<br/>ledger + pgvector)]
+    R1 --> DB
+    R2 --> DB
+    K -- cosine search --> DB
+    S3[(AWS S3 regulatory PDFs)] --> E[Chunk + embed<br/>all-MiniLM-L6-v2] --> DB
+```
 
-- 📫 Reach out at [![Email](https://img.shields.io/badge/-msriharshavardhan2001%40gmail.com-c14438?style=flat-square&labelColor=000000&logo=Gmail&link=mailto:msriharshavardhan2001@gmail.com)](mailto:msriharshavardhan2001@gmail.com)
+</details>
+      <p><sub><b>Roadmap (planned, not built yet):</b> FastAPI service with async REST endpoints · persistent checkpointing with <code>PostgresSaver</code> · JWT auth that infers <code>user_id</code> from HTTP headers.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>▸ <a href="https://github.com/Harsha2001-creater/Information-Retrieval-System">Information Retrieval System</a></h3>
+      <p>Question answering over multiple PDFs with an LLM, on a vector-based retrieval pipeline.</p>
+      <img src="https://img.shields.io/badge/LangChain-1E1B4B?style=flat-square&logo=langchain&logoColor=00F5FF" alt="LangChain"/>
+      <img src="https://img.shields.io/badge/PaLM%202-1E1B4B?style=flat-square" alt="PaLM 2"/>
+      <img src="https://img.shields.io/badge/Python-1E1B4B?style=flat-square&logo=python&logoColor=FFD43B" alt="Python"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>▸ <a href="https://github.com/Harsha2001-creater/Image-Classification-with-Hugging-Face-using-Vision-Transformers-ViT-">ViT Image Classification</a></h3>
+      <p>Vision Transformers for image classification with Hugging Face.</p>
+      <img src="https://img.shields.io/badge/Hugging%20Face-1E1B4B?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"/>
+      <img src="https://img.shields.io/badge/PyTorch-1E1B4B?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch"/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>▸ <a href="https://github.com/Harsha2001-creater/GEN-AI-with-HuggingFace-Pipeline">GenAI with Hugging Face Pipelines</a></h3>
+      <p>Generative AI tasks with Hugging Face pipelines.</p>
+      <img src="https://img.shields.io/badge/Hugging%20Face-1E1B4B?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"/>
+      <img src="https://img.shields.io/badge/Python-1E1B4B?style=flat-square&logo=python&logoColor=FFD43B" alt="Python"/>
+    </td>
+  </tr>
+</table>
 
-- 📄 Learn more about my journey [![Resume](https://img.shields.io/badge/-Resume-0a66c2?style=flat-square&labelColor=000000&logo=resume&link=https://drive.google.com/drive/folders/1L73hcZNihTv0P5PmuPsqgAOWSauT12Ks?usp=sharing)](https://drive.google.com/drive/folders/1L73hcZNihTv0P5PmuPsqgAOWSauT12Ks?usp=sharing)
+<!-- ═══════════════════════════ 04 STACK ═══════════════════════════ -->
+## ◈ 04 · Tech stack
 
-  
-- 🤝 Connect with me [![LinkedIn](https://img.shields.io/badge/-Connect-0a66c2?style=flat-square&labelColor=000000&logo=LinkedIn&link=https://www.linkedin.com/in/sriharshavardhanm/)](https://www.linkedin.com/in/sriharshavardhanm/)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,aws,azure,docker,postgres,fastapi,pytorch,sklearn,git&theme=dark&perline=9" alt="Python, AWS, Azure, Docker, PostgreSQL, FastAPI, PyTorch, scikit-learn, Git"/>
+</p>
 
+| Layer | Tools |
+|---|---|
+| **Agents and LLMs** | ![Claude](https://img.shields.io/badge/Claude-1E1B4B?style=flat-square&logo=claude&logoColor=D97757) ![MCP](https://img.shields.io/badge/MCP-1E1B4B?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1E1B4B?style=flat-square&logo=langgraph&logoColor=00F5FF) ![LangChain](https://img.shields.io/badge/LangChain-1E1B4B?style=flat-square&logo=langchain&logoColor=00F5FF) ![LangSmith](https://img.shields.io/badge/LangSmith-1E1B4B?style=flat-square) ![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI%20Agents%20SDK-1E1B4B?style=flat-square) ![OpenRouter](https://img.shields.io/badge/OpenRouter-1E1B4B?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude%20Code-1E1B4B?style=flat-square&logo=claude&logoColor=D97757) |
+| **Retrieval** | ![pgvector](https://img.shields.io/badge/pgvector-083344?style=flat-square&logo=postgresql&logoColor=00F5FF) ![Pinecone](https://img.shields.io/badge/Pinecone-083344?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-083344?style=flat-square) ![Embeddings](https://img.shields.io/badge/Embeddings-083344?style=flat-square) ![Reranking](https://img.shields.io/badge/Reranking-083344?style=flat-square) |
+| **Platform and cloud** | ![AWS Bedrock](https://img.shields.io/badge/AWS%20Bedrock-3B0764?style=flat-square) ![SageMaker](https://img.shields.io/badge/SageMaker-3B0764?style=flat-square) ![Databricks](https://img.shields.io/badge/Databricks-3B0764?style=flat-square&logo=databricks&logoColor=FF3621) ![FastAPI](https://img.shields.io/badge/FastAPI-3B0764?style=flat-square&logo=fastapi&logoColor=05998B) ![Docker](https://img.shields.io/badge/Docker-3B0764?style=flat-square&logo=docker&logoColor=2496ED) |
+| **Governance and safety** | ![Prompt-injection defense](https://img.shields.io/badge/Prompt--injection%20defense-4A044E?style=flat-square) ![PII detection](https://img.shields.io/badge/PII%20detection-4A044E?style=flat-square) ![Guardrails](https://img.shields.io/badge/Guardrails-4A044E?style=flat-square) ![Okta](https://img.shields.io/badge/Okta-4A044E?style=flat-square&logo=okta&logoColor=white) ![OAuth/SSO](https://img.shields.io/badge/OAuth%20%2F%20SSO-4A044E?style=flat-square) ![RBAC](https://img.shields.io/badge/RBAC-4A044E?style=flat-square) |
+| **Data** | ![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=FFD43B) ![SQL](https://img.shields.io/badge/SQL-1F2937?style=flat-square) ![PySpark](https://img.shields.io/badge/PySpark-1F2937?style=flat-square) ![Apache Airflow](https://img.shields.io/badge/Airflow-1F2937?style=flat-square&logo=apacheairflow&logoColor=017CEE) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=4169E1) |
 
+<!-- ═══════════════════════════ 05 EDUCATION ═══════════════════════════ -->
+## ◈ 05 · Education
 
-- ⚡ - Fun fact: Cricket ⚾ aficionado, even though I can't play regularly
+| Degree | School | Years | Notes |
+|---|---|---|---|
+| **M.S. Data Science** | University of Maryland, Baltimore County | 2023–2025 | GPA 3.97/4.0 |
+| **B.E. Computer Science and Engineering** | Saveetha School of Engineering | 2018–2022 | CGPA 9.17/10 · Best Outgoing Student (Certificate of Merit, 2022) |
 
-<h3 align="left">⚡ Data Engineering Stack:</h3>
-
-<div align="center">
-
-  <!-- Core Languages -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
-  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
-
-  <!-- Big Data & Lakehouse -->
-  <img src="https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black" />
-  <img src="https://img.shields.io/badge/Delta%20Lake-003366?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lakehouse%20Architecture-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
-
-  <!-- Cloud Platforms -->
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Azure%20Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Azure%20Data%20Factory-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-
-  <!-- Storage & Warehousing -->
-  <img src="https://img.shields.io/badge/ADLS%20Gen2-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Snowflake-56B9EB?style=for-the-badge&logo=snowflake&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge&logo=amazon-s3&logoColor=white" />
-
-  <!-- Streaming & Pipelines -->
-  <img src="https://img.shields.io/badge/Structured%20Streaming-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/ETL%20%2F%20ELT-4B8BBE?style=for-the-badge&logo=data&logoColor=white" />
-
-  <!-- Orchestration & Transformation -->
-  <img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
-
-  <!-- DevOps -->
-  <img src="https://img.shields.io/badge/Git-181717?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white" />
-
-  <!-- Healthcare Domain -->
-  <img src="https://img.shields.io/badge/Healthcare%20Data-0A66C2?style=for-the-badge&logo=data&logoColor=white" />
-  <img src="https://img.shields.io/badge/EHR%20%2F%20EMR-4B8BBE?style=for-the-badge&logo=data&logoColor=white" />
-  <img src="https://img.shields.io/badge/HEDIS%20Metrics-F7931E?style=for-the-badge&logo=data&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claims%20Data-0089D6?style=for-the-badge&logo=data&logoColor=white" />
-
-</div>
-
-
-### Education:
-- **University of Maryland, Baltimore County**
-  - *Masters in Data Science* (Aug. 2023 – May. 2025)
-  - CGPA: 3.97/4.0
-
-- **Saveetha University**
-  - *Bachelor of Engineering, Computer Science* (Aug. 2018 – July. 2022)
-  - CGPA: 9.17/10.0
-  - Univerity Gold Medalist
-
-
-<div style="display: flex; justify-content: center; align-items: center;">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=harsha2001-creater&show_icons=true&locale=en&layout=compact" alt="harsha2001-creater" width="400" />
-</div>
-
-
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/sriharshavardhan"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://www.buymeacoffee.com/sriharshavardhan" /></a></p><br><br>
-
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF%2C25:7C3AED%2C55:1E1B4B%2C100:0D1117&height=120&section=footer">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,45:7C3AED,100:4C1D95&height=120&section=footer" width="100%" alt="">
+  </picture>
+</p>
