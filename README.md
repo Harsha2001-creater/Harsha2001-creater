@@ -16,6 +16,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/sriharshavardhanm/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"/></a>
   <a href="mailto:sriharshavardhanmadhiri@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-20F8FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email"/></a>
+  <a href="https://www.youtube.com/@BuildAIwithHarsha"><img src="https://img.shields.io/badge/YouTube-Watch-7C3AED?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="Watch Build AI with Harsha on YouTube"/></a>
   <a href="https://github.com/Harsha2001-creater/Banking-Agent"><img src="https://img.shields.io/badge/Featured-NexusBank%20AI-9333EA?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Featured project: NexusBank AI"/></a>
 </p>
 
